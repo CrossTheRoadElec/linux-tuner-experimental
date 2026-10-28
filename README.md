@@ -43,5 +43,5 @@ Flatpak/Snap/etc typically have critical limitations that block necessary featur
 
 ## Licensing
 
-Download and usage of Phoenix Tuner X is subject to our [license](license.txt) terms. Redistribution of Phoenix Tuner X is strictly prohibited.
+Download and usage of Phoenix Tuner X is subject to our [license](CTRE_LICENSE.txt) terms. Redistribution of Phoenix Tuner X is strictly prohibited.
 
