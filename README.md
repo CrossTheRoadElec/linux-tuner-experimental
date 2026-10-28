@@ -12,7 +12,7 @@ OS (glibc >2.38)
 - Debian >13
 - Fedora >39
 
-WPE Webkit support (required for Wayland support):
+(Optional, only required if not running under XWayland): WPE Webkit support (required for Wayland support):
 - `libwpebackend` 1.16.0
 - `libwpewebkit` 2.48.3
 
