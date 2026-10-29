@@ -11,7 +11,7 @@ Download and usage of Phoenix Tuner X is subject to our [license](CTRE_LICENSE.t
 
 ## Requirements
 
-OS (glibc >=2.38)
+OS (x64 or ARM64, glibc >=2.38)
 - Ubuntu >=24.04
 - Debian >=13
 - Fedora >=39
