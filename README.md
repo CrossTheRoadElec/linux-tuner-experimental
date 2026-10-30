@@ -42,6 +42,10 @@ Tuner X relies on WPE WebKit for stable Wayland WebView support (required for fe
 
 No.
 
+### Why is Tuner X not available on AUR/APT/etc?
+
+This resource is provided as an experiment to gauge community demand and maintainability. We will reevaluate publishing to OS repositories at a later date.
+
 ### Why not package Tuner X using Flatpak/Snap/etc.?
 
 Flatpak/Snap/etc. typically have critical limitations, such as sandboxing restrictions, that block necessary features of Tuner X.
